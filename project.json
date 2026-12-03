@@ -1,0 +1,15 @@
+{
+  "format": "messier-project-folder",
+  "version": 1,
+  "name": "Waterworks",
+  "startScene": "scenes/Waterworks.messier",
+  "build": {
+    "title": "Waterworks",
+    "scenes": [
+      {
+        "id": "scenes/Waterworks.messier",
+        "enabled": true
+      }
+    ]
+  }
+}

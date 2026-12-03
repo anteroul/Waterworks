@@ -1,0 +1,8473 @@
+{
+  "format": "messier-scene",
+  "version": 3,
+  "settings": {
+    "ambientColor": [
+      0.55,
+      0.62,
+      0.75
+    ],
+    "ambientIntensity": 0.25,
+    "background": [
+      0.06,
+      0.062,
+      0.065
+    ],
+    "exposure": 1,
+    "shadowDistance": 45,
+    "shadowCascades": 3,
+    "sky": {
+      "mode": "gradient",
+      "top": [
+        0.045,
+        0.11,
+        0.34
+      ],
+      "horizon": [
+        0.34,
+        0.4,
+        0.52
+      ],
+      "ground": [
+        0.05,
+        0.047,
+        0.043
+      ],
+      "sunSize": 1.2,
+      "sunGlow": 0.35,
+      "intensity": 1,
+      "rotation": 0,
+      "lighting": 0.8
+    },
+    "post": {
+      "antialiasing": "msaa",
+      "bloom": 0.2,
+      "bloomThreshold": 1,
+      "bloomScatter": 0.7
+    },
+    "physics": {
+      "gravity": [
+        0,
+        -9.81,
+        0
+      ],
+      "iterations": 4
+    }
+  },
+  "objects": [
+    {
+      "name": "Ground",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Yard",
+          "position": [
+            0,
+            -2.25,
+            -5
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            16,
+            4.5,
+            26
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Concrete",
+            "baseColor": [
+              0.5,
+              0.5,
+              0.47,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.9,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Far Bank",
+          "position": [
+            0,
+            -2.25,
+            -33.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            16,
+            4.5,
+            7
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Concrete",
+            "baseColor": [
+              0.5,
+              0.5,
+              0.47,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.9,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Gallery Floor",
+          "position": [
+            0,
+            -2.25,
+            -55.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            16,
+            4.5,
+            17
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Concrete",
+            "baseColor": [
+              0.5,
+              0.5,
+              0.47,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.9,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Canal Bed",
+          "position": [
+            0,
+            -4.75,
+            -24
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            16,
+            0.5,
+            12
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Dark Concrete",
+            "baseColor": [
+              0.28,
+              0.29,
+              0.3,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.85,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Canal Wall",
+          "position": [
+            -8.25,
+            -1.7,
+            -24
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.5,
+            4.6,
+            12
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Dark Concrete",
+            "baseColor": [
+              0.28,
+              0.29,
+              0.3,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.85,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Canal Wall",
+          "position": [
+            8.25,
+            -1.7,
+            -24
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.5,
+            4.6,
+            12
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Dark Concrete",
+            "baseColor": [
+              0.28,
+              0.29,
+              0.3,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.85,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Yard Features",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Step 1",
+          "position": [
+            -3.5,
+            0.125,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            0.25,
+            2.4
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Dark Concrete",
+            "baseColor": [
+              0.28,
+              0.29,
+              0.3,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.85,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Step 2",
+          "position": [
+            -4.5,
+            0.25,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            0.5,
+            2.4
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Dark Concrete",
+            "baseColor": [
+              0.28,
+              0.29,
+              0.3,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.85,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Step 3",
+          "position": [
+            -5.5,
+            0.375,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            0.75,
+            2.4
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Dark Concrete",
+            "baseColor": [
+              0.28,
+              0.29,
+              0.3,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.85,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Lookout",
+          "position": [
+            -7,
+            0.375,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            2,
+            0.75,
+            2.4
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Dark Concrete",
+            "baseColor": [
+              0.28,
+              0.29,
+              0.3,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.85,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Ramp",
+          "position": [
+            3.4,
+            0.5,
+            4.6
+          ],
+          "rotation": [
+            0,
+            0,
+            0.17364817766693033,
+            0.984807753012208
+          ],
+          "scale": [
+            3.6,
+            0.2,
+            2
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Ledge",
+          "position": [
+            6.6,
+            0.6,
+            4.6
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            2.8,
+            1.2,
+            3
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Dark Concrete",
+            "baseColor": [
+              0.28,
+              0.29,
+              0.3,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.85,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Small Crate 1",
+          "position": [
+            6.2,
+            1.5,
+            4
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            0.6
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.7,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Small Crate 2",
+          "position": [
+            6.9,
+            1.5,
+            4.8
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            0.6
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.7,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Small Crate 3",
+          "position": [
+            6.55,
+            2.1,
+            4.4
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            0.6
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.7,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Crate",
+      "position": [
+        3,
+        0.6,
+        -2
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cube",
+        "args": [
+          1
+        ]
+      },
+      "material": {
+        "name": "Wood",
+        "baseColor": [
+          0.45,
+          0.29,
+          0.15,
+          1
+        ],
+        "metallic": 0,
+        "roughness": 0.8,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      },
+      "rigidBody": {
+        "type": "dynamic",
+        "shape": "box",
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "halfExtents": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "radius": 0.5,
+        "height": 1,
+        "isTrigger": false,
+        "layer": 0,
+        "collidesWith": 65535,
+        "mass": 8,
+        "friction": 0.6,
+        "restitution": 0.1,
+        "linearDamping": 0.05,
+        "angularDamping": 0.1,
+        "useGravity": true,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "ccd": false
+      },
+      "audioSource": {
+        "volume": 0.7,
+        "pitch": 1,
+        "loop": false,
+        "playOnStart": false,
+        "spatial": true,
+        "minDistance": 2,
+        "maxDistance": 40,
+        "clip": {
+          "sfx": [
+            2,
+            160,
+            -2.5,
+            0,
+            0.04,
+            0.3,
+            0.8,
+            0,
+            0,
+            0.5,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0.9,
+            1
+          ]
+        }
+      },
+      "behaviours": [
+        {
+          "script": "Crate",
+          "enabled": true,
+          "overrides": {}
+        }
+      ]
+    },
+    {
+      "name": "Pressure Plate",
+      "position": [
+        3,
+        0,
+        -6
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "rigidBody": {
+        "type": "static",
+        "shape": "box",
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "halfExtents": [
+          1,
+          0.4,
+          1
+        ],
+        "radius": 0.5,
+        "height": 2,
+        "isTrigger": true,
+        "layer": 0,
+        "collidesWith": 65535,
+        "mass": 1,
+        "friction": 0.5,
+        "restitution": 0.1,
+        "linearDamping": 0.05,
+        "angularDamping": 0.1,
+        "useGravity": true,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "ccd": false
+      },
+      "behaviours": [
+        {
+          "script": "PressurePlate",
+          "enabled": true,
+          "overrides": {}
+        }
+      ],
+      "children": [
+        {
+          "name": "Plate Base",
+          "position": [
+            0,
+            0.04,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            2.2,
+            0.08,
+            2.2
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        },
+        {
+          "name": "Plate Top",
+          "position": [
+            0,
+            0.12,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1.8,
+            0.08,
+            1.8
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Plate Light",
+            "baseColor": [
+              0.1,
+              0.5,
+              0.2,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.5,
+            "emissive": [
+              0.2,
+              1,
+              0.35
+            ],
+            "emissiveStrength": 0.3,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Laser Fence",
+      "position": [
+        0,
+        0,
+        -8
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "rigidBody": {
+        "type": "static",
+        "shape": "box",
+        "center": [
+          0,
+          0.8,
+          0
+        ],
+        "halfExtents": [
+          8,
+          0.8,
+          0.08
+        ],
+        "radius": 0.5,
+        "height": 2,
+        "isTrigger": false,
+        "layer": 4,
+        "collidesWith": 65533,
+        "mass": 1,
+        "friction": 0.5,
+        "restitution": 0.1,
+        "linearDamping": 0.05,
+        "angularDamping": 0.1,
+        "useGravity": true,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "ccd": false
+      },
+      "children": [
+        {
+          "name": "Beam",
+          "position": [
+            0,
+            0.35,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            16,
+            0.05,
+            0.05
+          ],
+          "visible": true,
+          "castShadows": false,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Laser",
+            "baseColor": [
+              0.2,
+              1,
+              0.9,
+              0.7
+            ],
+            "metallic": 0,
+            "roughness": 0.5,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": true,
+            "blend": "additive"
+          }
+        },
+        {
+          "name": "Beam",
+          "position": [
+            0,
+            0.8,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            16,
+            0.05,
+            0.05
+          ],
+          "visible": true,
+          "castShadows": false,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Laser",
+            "baseColor": [
+              0.2,
+              1,
+              0.9,
+              0.7
+            ],
+            "metallic": 0,
+            "roughness": 0.5,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": true,
+            "blend": "additive"
+          }
+        },
+        {
+          "name": "Beam",
+          "position": [
+            0,
+            1.25,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            16,
+            0.05,
+            0.05
+          ],
+          "visible": true,
+          "castShadows": false,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Laser",
+            "baseColor": [
+              0.2,
+              1,
+              0.9,
+              0.7
+            ],
+            "metallic": 0,
+            "roughness": 0.5,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": true,
+            "blend": "additive"
+          }
+        },
+        {
+          "name": "Emitter",
+          "position": [
+            -8,
+            0.8,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.25,
+            1.6,
+            0.25
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        },
+        {
+          "name": "Emitter",
+          "position": [
+            8,
+            0.8,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.25,
+            1.6,
+            0.25
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Gate Wall",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Wall",
+          "position": [
+            -5.075,
+            1.5,
+            -10
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            5.85,
+            3,
+            0.6
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Concrete",
+            "baseColor": [
+              0.5,
+              0.5,
+              0.47,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.9,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Wall",
+          "position": [
+            5.075,
+            1.5,
+            -10
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            5.85,
+            3,
+            0.6
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Concrete",
+            "baseColor": [
+              0.5,
+              0.5,
+              0.47,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.9,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Pillar",
+          "position": [
+            -2.4,
+            1.7,
+            -10
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.6,
+            3.4,
+            0.9
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Dark Concrete",
+            "baseColor": [
+              0.28,
+              0.29,
+              0.3,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.85,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Pillar",
+          "position": [
+            2.4,
+            1.7,
+            -10
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.6,
+            3.4,
+            0.9
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Dark Concrete",
+            "baseColor": [
+              0.28,
+              0.29,
+              0.3,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.85,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Gate",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Left Door",
+          "position": [
+            -1.05,
+            1.35,
+            -10
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1.95,
+            2.6,
+            0.2
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Rusty Iron",
+            "baseColor": [
+              0.42,
+              0.22,
+              0.12,
+              1
+            ],
+            "metallic": 0.6,
+            "roughness": 0.65,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 10,
+            "friction": 0.3,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "",
+            "anchor": [
+              -0.5,
+              0,
+              0
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "useLimits": true,
+            "limitMin": 0,
+            "limitMax": 100,
+            "motorSpeed": -90,
+            "motorForce": 3000,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        },
+        {
+          "name": "Right Door",
+          "position": [
+            1.05,
+            1.35,
+            -10
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1.95,
+            2.6,
+            0.2
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Rusty Iron",
+            "baseColor": [
+              0.42,
+              0.22,
+              0.12,
+              1
+            ],
+            "metallic": 0.6,
+            "roughness": 0.65,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 10,
+            "friction": 0.3,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "",
+            "anchor": [
+              0.5,
+              0,
+              0
+            ],
+            "axis": [
+              0,
+              -1,
+              0
+            ],
+            "useLimits": true,
+            "limitMin": 0,
+            "limitMax": 100,
+            "motorSpeed": -90,
+            "motorForce": 3000,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Canal Water",
+      "position": [
+        0,
+        -2.5,
+        -24
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        16,
+        4,
+        12
+      ],
+      "visible": true,
+      "castShadows": false,
+      "mesh": {
+        "primitive": "cube",
+        "args": [
+          1
+        ]
+      },
+      "material": {
+        "name": "Water",
+        "baseColor": [
+          0.12,
+          0.32,
+          0.42,
+          0.6
+        ],
+        "metallic": 0.1,
+        "roughness": 0.05,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "alpha"
+      },
+      "waterVolume": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "halfExtents": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "density": 5,
+        "linearDrag": 3,
+        "angularDrag": 2,
+        "flow": [
+          0,
+          0,
+          -0.9
+        ]
+      }
+    },
+    {
+      "name": "Raft",
+      "position": [
+        0,
+        -0.45,
+        -19.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "rigidBody": {
+        "type": "dynamic",
+        "shape": "box",
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "halfExtents": [
+          1.5,
+          0.2,
+          1.3
+        ],
+        "radius": 0.5,
+        "height": 2,
+        "isTrigger": false,
+        "layer": 0,
+        "collidesWith": 65535,
+        "mass": 3,
+        "friction": 0.9,
+        "restitution": 0.1,
+        "linearDamping": 0.05,
+        "angularDamping": 3,
+        "useGravity": true,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "ccd": false
+      },
+      "joint": {
+        "type": "spring",
+        "target": "",
+        "anchor": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "useLimits": false,
+        "limitMin": -45,
+        "limitMax": 45,
+        "motorSpeed": 0,
+        "motorForce": 0,
+        "distance": 0,
+        "stiffness": 300,
+        "damping": 40,
+        "collideConnected": false
+      },
+      "behaviours": [
+        {
+          "script": "Raft",
+          "enabled": true,
+          "overrides": {}
+        }
+      ],
+      "children": [
+        {
+          "name": "Log",
+          "position": [
+            0,
+            0,
+            -1.04
+          ],
+          "rotation": [
+            0,
+            0,
+            0.7071067811865475,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.26,
+              3,
+              12
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        },
+        {
+          "name": "Log",
+          "position": [
+            0,
+            0,
+            -0.52
+          ],
+          "rotation": [
+            0,
+            0,
+            0.7071067811865475,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.26,
+              3,
+              12
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        },
+        {
+          "name": "Log",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0.7071067811865475,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.26,
+              3,
+              12
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        },
+        {
+          "name": "Log",
+          "position": [
+            0,
+            0,
+            0.52
+          ],
+          "rotation": [
+            0,
+            0,
+            0.7071067811865475,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.26,
+              3,
+              12
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        },
+        {
+          "name": "Log",
+          "position": [
+            0,
+            0,
+            1.04
+          ],
+          "rotation": [
+            0,
+            0,
+            0.7071067811865475,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.26,
+              3,
+              12
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Barrels",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Barrel 1",
+          "position": [
+            -5,
+            -0.3,
+            -21
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.4,
+              0.9,
+              16
+            ]
+          },
+          "material": {
+            "name": "Rusty Iron",
+            "baseColor": [
+              0.42,
+              0.22,
+              0.12,
+              1
+            ],
+            "metallic": 0.6,
+            "roughness": 0.65,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "convex",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.4000000059604645,
+              0.44999998807907104,
+              0.4000000059604645
+            ],
+            "radius": 0.44999998807907104,
+            "height": 0.8999999761581421,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 0.4,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Barrel 2",
+          "position": [
+            5,
+            -0.3,
+            -23.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.4,
+              0.9,
+              16
+            ]
+          },
+          "material": {
+            "name": "Rusty Iron",
+            "baseColor": [
+              0.42,
+              0.22,
+              0.12,
+              1
+            ],
+            "metallic": 0.6,
+            "roughness": 0.65,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "convex",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.4000000059604645,
+              0.44999998807907104,
+              0.4000000059604645
+            ],
+            "radius": 0.44999998807907104,
+            "height": 0.8999999761581421,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 0.4,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Barrel 3",
+          "position": [
+            -4.5,
+            -0.3,
+            -26.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.4,
+              0.9,
+              16
+            ]
+          },
+          "material": {
+            "name": "Rusty Iron",
+            "baseColor": [
+              0.42,
+              0.22,
+              0.12,
+              1
+            ],
+            "metallic": 0.6,
+            "roughness": 0.65,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "convex",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.4000000059604645,
+              0.44999998807907104,
+              0.4000000059604645
+            ],
+            "radius": 0.44999998807907104,
+            "height": 0.8999999761581421,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 0.4,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bridge",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Near Post",
+          "position": [
+            0,
+            -0.6,
+            -36.85
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.3,
+            1.2,
+            0.3
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "../Plank 1",
+            "anchor": [
+              0,
+              0.5,
+              -0.5
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 0,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        },
+        {
+          "name": "Far Post",
+          "position": [
+            0,
+            -0.6,
+            -47.15
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.3,
+            1.2,
+            0.3
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Plank 1",
+          "position": [
+            0,
+            -0.18299999999999994,
+            -37.5
+          ],
+          "rotation": [
+            -0.10616543842987168,
+            0,
+            0,
+            0.9943484800023547
+          ],
+          "scale": [
+            1.8,
+            0.15,
+            1.0230620704532056
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 3,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.9,
+            "restitution": 0.1,
+            "linearDamping": 0.2,
+            "angularDamping": 0.6,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "../Plank 2",
+            "anchor": [
+              0,
+              0.5,
+              -0.5
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 0,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        },
+        {
+          "name": "Plank 2",
+          "position": [
+            0,
+            -0.37499999999999994,
+            -38.5
+          ],
+          "rotation": [
+            -0.08312681254535116,
+            0,
+            0,
+            0.9965389771785397
+          ],
+          "scale": [
+            1.8,
+            0.15,
+            1.0140138066121192
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 3,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.9,
+            "restitution": 0.1,
+            "linearDamping": 0.2,
+            "angularDamping": 0.6,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "../Plank 3",
+            "anchor": [
+              0,
+              0.5,
+              -0.5
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 0,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        },
+        {
+          "name": "Plank 3",
+          "position": [
+            0,
+            -0.519,
+            -39.5
+          ],
+          "rotation": [
+            -0.05967898086042502,
+            0,
+            0,
+            0.9982176211846098
+          ],
+          "scale": [
+            1.8,
+            0.15,
+            1.0071742649611337
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 3,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.9,
+            "restitution": 0.1,
+            "linearDamping": 0.2,
+            "angularDamping": 0.6,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "../Plank 4",
+            "anchor": [
+              0,
+              0.5,
+              -0.5
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 0,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        },
+        {
+          "name": "Plank 4",
+          "position": [
+            0,
+            -0.615,
+            -40.5
+          ],
+          "rotation": [
+            -0.035930249394389255,
+            0,
+            0,
+            0.9993543001250642
+          ],
+          "scale": [
+            1.8,
+            0.15,
+            1.0025886494470202
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 3,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.9,
+            "restitution": 0.1,
+            "linearDamping": 0.2,
+            "angularDamping": 0.6,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "../Plank 5",
+            "anchor": [
+              0,
+              0.5,
+              -0.5
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 0,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        },
+        {
+          "name": "Plank 5",
+          "position": [
+            0,
+            -0.6629999999999999,
+            -41.5
+          ],
+          "rotation": [
+            -0.011997408963805422,
+            0,
+            0,
+            0.9999280284991291
+          ],
+          "scale": [
+            1.8,
+            0.15,
+            1.0002879585399396
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 3,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.9,
+            "restitution": 0.1,
+            "linearDamping": 0.2,
+            "angularDamping": 0.6,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "../Plank 6",
+            "anchor": [
+              0,
+              0.5,
+              -0.5
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 0,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        },
+        {
+          "name": "Plank 6",
+          "position": [
+            0,
+            -0.6629999999999999,
+            -42.5
+          ],
+          "rotation": [
+            0.011997408963805422,
+            0,
+            0,
+            0.9999280284991291
+          ],
+          "scale": [
+            1.8,
+            0.15,
+            1.0002879585399396
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 3,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.9,
+            "restitution": 0.1,
+            "linearDamping": 0.2,
+            "angularDamping": 0.6,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "../Plank 7",
+            "anchor": [
+              0,
+              0.5,
+              -0.5
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 0,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        },
+        {
+          "name": "Plank 7",
+          "position": [
+            0,
+            -0.615,
+            -43.5
+          ],
+          "rotation": [
+            0.035930249394389255,
+            0,
+            0,
+            0.9993543001250642
+          ],
+          "scale": [
+            1.8,
+            0.15,
+            1.0025886494470202
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 3,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.9,
+            "restitution": 0.1,
+            "linearDamping": 0.2,
+            "angularDamping": 0.6,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "../Plank 8",
+            "anchor": [
+              0,
+              0.5,
+              -0.5
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 0,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        },
+        {
+          "name": "Plank 8",
+          "position": [
+            0,
+            -0.519,
+            -44.5
+          ],
+          "rotation": [
+            0.05967898086042502,
+            0,
+            0,
+            0.9982176211846098
+          ],
+          "scale": [
+            1.8,
+            0.15,
+            1.0071742649611337
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 3,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.9,
+            "restitution": 0.1,
+            "linearDamping": 0.2,
+            "angularDamping": 0.6,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "../Plank 9",
+            "anchor": [
+              0,
+              0.5,
+              -0.5
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 0,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        },
+        {
+          "name": "Plank 9",
+          "position": [
+            0,
+            -0.37499999999999994,
+            -45.5
+          ],
+          "rotation": [
+            0.08312681254535116,
+            0,
+            0,
+            0.9965389771785397
+          ],
+          "scale": [
+            1.8,
+            0.15,
+            1.0140138066121192
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 3,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.9,
+            "restitution": 0.1,
+            "linearDamping": 0.2,
+            "angularDamping": 0.6,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "../Plank 10",
+            "anchor": [
+              0,
+              0.5,
+              -0.5
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 0,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        },
+        {
+          "name": "Plank 10",
+          "position": [
+            0,
+            -0.18299999999999994,
+            -46.5
+          ],
+          "rotation": [
+            0.10616543842987168,
+            0,
+            0,
+            0.9943484800023547
+          ],
+          "scale": [
+            1.8,
+            0.15,
+            1.0230620704532056
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 3,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.9,
+            "restitution": 0.1,
+            "linearDamping": 0.2,
+            "angularDamping": 0.6,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "../Far Post",
+            "anchor": [
+              0,
+              0.5,
+              -0.5
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 0,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          }
+        },
+        {
+          "name": "Rope Post",
+          "position": [
+            -1,
+            0.65,
+            -36.7
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.07,
+              1.3,
+              8
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        },
+        {
+          "name": "Rope Post",
+          "position": [
+            -1,
+            0.65,
+            -47.3
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.07,
+              1.3,
+              8
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        },
+        {
+          "name": "Rope Post",
+          "position": [
+            1,
+            0.65,
+            -36.7
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.07,
+              1.3,
+              8
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        },
+        {
+          "name": "Rope Post",
+          "position": [
+            1,
+            0.65,
+            -47.3
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.07,
+              1.3,
+              8
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hammers",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Hammer 1",
+          "position": [
+            0,
+            5.2,
+            -40
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              -4.6,
+              0
+            ],
+            "halfExtents": [
+              0.45,
+              0.45,
+              0.65
+            ],
+            "radius": 0.5,
+            "height": 2,
+            "isTrigger": false,
+            "layer": 2,
+            "collidesWith": 65527,
+            "mass": 30,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "",
+            "anchor": [
+              0,
+              0,
+              0
+            ],
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 4000,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          },
+          "behaviours": [
+            {
+              "script": "Hammer",
+              "enabled": true,
+              "overrides": {
+                "phase": 0
+              }
+            }
+          ],
+          "children": [
+            {
+              "name": "Shaft",
+              "position": [
+                0,
+                -2.2,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "primitive": "cylinder",
+                "args": [
+                  0.07,
+                  4.4,
+                  8
+                ]
+              },
+              "material": {
+                "name": "Iron",
+                "baseColor": [
+                  0.12,
+                  0.12,
+                  0.13,
+                  1
+                ],
+                "metallic": 1,
+                "roughness": 0.45,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Head",
+              "position": [
+                0,
+                -4.6,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                0.9,
+                0.9,
+                1.3
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "primitive": "cube",
+                "args": [
+                  1
+                ]
+              },
+              "material": {
+                "name": "Rusty Iron",
+                "baseColor": [
+                  0.42,
+                  0.22,
+                  0.12,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.65,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Hammer 2",
+          "position": [
+            0,
+            5.2,
+            -44
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "box",
+            "center": [
+              0,
+              -4.6,
+              0
+            ],
+            "halfExtents": [
+              0.45,
+              0.45,
+              0.65
+            ],
+            "radius": 0.5,
+            "height": 2,
+            "isTrigger": false,
+            "layer": 2,
+            "collidesWith": 65527,
+            "mass": 30,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "joint": {
+            "type": "hinge",
+            "target": "",
+            "anchor": [
+              0,
+              0,
+              0
+            ],
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "useLimits": false,
+            "limitMin": -45,
+            "limitMax": 45,
+            "motorSpeed": 0,
+            "motorForce": 4000,
+            "distance": 1,
+            "stiffness": 50,
+            "damping": 2,
+            "collideConnected": false
+          },
+          "behaviours": [
+            {
+              "script": "Hammer",
+              "enabled": true,
+              "overrides": {
+                "phase": 0.5
+              }
+            }
+          ],
+          "children": [
+            {
+              "name": "Shaft",
+              "position": [
+                0,
+                -2.2,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "primitive": "cylinder",
+                "args": [
+                  0.07,
+                  4.4,
+                  8
+                ]
+              },
+              "material": {
+                "name": "Iron",
+                "baseColor": [
+                  0.12,
+                  0.12,
+                  0.13,
+                  1
+                ],
+                "metallic": 1,
+                "roughness": 0.45,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Head",
+              "position": [
+                0,
+                -4.6,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                0.9,
+                0.9,
+                1.3
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "primitive": "cube",
+                "args": [
+                  1
+                ]
+              },
+              "material": {
+                "name": "Rusty Iron",
+                "baseColor": [
+                  0.42,
+                  0.22,
+                  0.12,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.65,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Frame Leg",
+          "position": [
+            -4.8,
+            2.4,
+            -40
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.2,
+            7.4,
+            0.2
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Frame Leg",
+          "position": [
+            4.8,
+            2.4,
+            -40
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.2,
+            7.4,
+            0.2
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Frame Beam",
+          "position": [
+            0,
+            5.3,
+            -40
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            9.8,
+            0.2,
+            0.2
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        },
+        {
+          "name": "Frame Leg",
+          "position": [
+            -4.8,
+            2.4,
+            -44
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.2,
+            7.4,
+            0.2
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Frame Leg",
+          "position": [
+            4.8,
+            2.4,
+            -44
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.2,
+            7.4,
+            0.2
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Frame Beam",
+          "position": [
+            0,
+            5.3,
+            -44
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            9.8,
+            0.2,
+            0.2
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cannon",
+      "position": [
+        7.2,
+        0.6,
+        -55
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "rigidBody": {
+        "type": "static",
+        "shape": "box",
+        "center": [
+          0,
+          -0.3,
+          0
+        ],
+        "halfExtents": [
+          0.7,
+          0.3,
+          0.5
+        ],
+        "radius": 0.5,
+        "height": 2,
+        "isTrigger": false,
+        "layer": 0,
+        "collidesWith": 65535,
+        "mass": 1,
+        "friction": 0.5,
+        "restitution": 0.1,
+        "linearDamping": 0.05,
+        "angularDamping": 0.1,
+        "useGravity": true,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "ccd": false
+      },
+      "audioSource": {
+        "volume": 1,
+        "pitch": 1,
+        "loop": false,
+        "playOnStart": false,
+        "spatial": true,
+        "minDistance": 2,
+        "maxDistance": 40,
+        "clip": {
+          "sfx": [
+            4,
+            1800,
+            -1.6,
+            0,
+            0.12,
+            0.75,
+            0.7,
+            0,
+            0,
+            0.5,
+            0,
+            1,
+            0,
+            0,
+            2600,
+            0.5,
+            1
+          ]
+        }
+      },
+      "behaviours": [
+        {
+          "script": "Cannon",
+          "enabled": true,
+          "overrides": {}
+        }
+      ],
+      "children": [
+        {
+          "name": "Carriage",
+          "position": [
+            0,
+            -0.3,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1.4,
+            0.6,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Wood",
+            "baseColor": [
+              0.45,
+              0.29,
+              0.15,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.8,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        },
+        {
+          "name": "Barrel",
+          "position": [
+            -0.4,
+            0.55,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0.7071067811865475,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cylinder",
+            "args": [
+              0.3,
+              1.6,
+              16
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cannon Stand",
+      "position": [
+        7.2,
+        0.15,
+        -55
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1.8,
+        0.3,
+        1.4
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cube",
+        "args": [
+          1
+        ]
+      },
+      "material": {
+        "name": "Dark Concrete",
+        "baseColor": [
+          0.28,
+          0.29,
+          0.3,
+          1
+        ],
+        "metallic": 0,
+        "roughness": 0.85,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Cannonballs",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Cannonball 1",
+          "position": [
+            7.2,
+            1.2,
+            -55
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": false,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "sphere",
+            "args": [
+              0.18,
+              16,
+              10
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "sphere",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.18,
+            "height": 2,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.5,
+            "restitution": 0.3,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": true
+          },
+          "behaviours": [
+            {
+              "script": "Cannonball",
+              "enabled": true,
+              "overrides": {}
+            }
+          ]
+        },
+        {
+          "name": "Cannonball 2",
+          "position": [
+            7.2,
+            1.2,
+            -55
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": false,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "sphere",
+            "args": [
+              0.18,
+              16,
+              10
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "sphere",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.18,
+            "height": 2,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.5,
+            "restitution": 0.3,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": true
+          },
+          "behaviours": [
+            {
+              "script": "Cannonball",
+              "enabled": true,
+              "overrides": {}
+            }
+          ]
+        },
+        {
+          "name": "Cannonball 3",
+          "position": [
+            7.2,
+            1.2,
+            -55
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": false,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "sphere",
+            "args": [
+              0.18,
+              16,
+              10
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "sphere",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.18,
+            "height": 2,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.5,
+            "restitution": 0.3,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": true
+          },
+          "behaviours": [
+            {
+              "script": "Cannonball",
+              "enabled": true,
+              "overrides": {}
+            }
+          ]
+        },
+        {
+          "name": "Cannonball 4",
+          "position": [
+            7.2,
+            1.2,
+            -55
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": false,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "sphere",
+            "args": [
+              0.18,
+              16,
+              10
+            ]
+          },
+          "material": {
+            "name": "Iron",
+            "baseColor": [
+              0.12,
+              0.12,
+              0.13,
+              1
+            ],
+            "metallic": 1,
+            "roughness": 0.45,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "dynamic",
+            "shape": "sphere",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.18,
+            "height": 2,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 2,
+            "friction": 0.5,
+            "restitution": 0.3,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": true
+          },
+          "behaviours": [
+            {
+              "script": "Cannonball",
+              "enabled": true,
+              "overrides": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gong",
+      "position": [
+        -7.6,
+        1.3,
+        -55
+      ],
+      "rotation": [
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          1.2,
+          0.05,
+          32
+        ]
+      },
+      "material": {
+        "name": "Brass",
+        "baseColor": [
+          1,
+          0.72,
+          0.3,
+          1
+        ],
+        "metallic": 1,
+        "roughness": 0.3,
+        "emissive": [
+          1,
+          0.6,
+          0.2
+        ],
+        "emissiveStrength": 0.25,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      },
+      "rigidBody": {
+        "type": "static",
+        "shape": "convex",
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "halfExtents": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "radius": 0.5,
+        "height": 2,
+        "isTrigger": false,
+        "layer": 0,
+        "collidesWith": 65535,
+        "mass": 1,
+        "friction": 0.5,
+        "restitution": 0.1,
+        "linearDamping": 0.05,
+        "angularDamping": 0.1,
+        "useGravity": true,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "ccd": false
+      },
+      "audioSource": {
+        "volume": 1,
+        "pitch": 1,
+        "loop": false,
+        "playOnStart": false,
+        "spatial": true,
+        "minDistance": 2,
+        "maxDistance": 40,
+        "clip": {
+          "sfx": [
+            2,
+            220,
+            0,
+            0,
+            0.05,
+            1.2,
+            0,
+            0,
+            0,
+            0.5,
+            0,
+            1.5,
+            0.05,
+            0,
+            0,
+            0.5,
+            1
+          ]
+        }
+      },
+      "behaviours": [
+        {
+          "script": "Gong",
+          "enabled": true,
+          "overrides": {}
+        }
+      ]
+    },
+    {
+      "name": "Gong Post",
+      "position": [
+        -7.6,
+        1.35,
+        -56.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.08,
+          2.7,
+          8
+        ]
+      },
+      "material": {
+        "name": "Iron",
+        "baseColor": [
+          0.12,
+          0.12,
+          0.13,
+          1
+        ],
+        "metallic": 1,
+        "roughness": 0.45,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Gong Post",
+      "position": [
+        -7.6,
+        1.35,
+        -53.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.08,
+          2.7,
+          8
+        ]
+      },
+      "material": {
+        "name": "Iron",
+        "baseColor": [
+          0.12,
+          0.12,
+          0.13,
+          1
+        ],
+        "metallic": 1,
+        "roughness": 0.45,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Exit Wall",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Wall",
+          "position": [
+            -4.9,
+            2,
+            -60
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            6.2,
+            4,
+            0.6
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Concrete",
+            "baseColor": [
+              0.5,
+              0.5,
+              0.47,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.9,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Wall",
+          "position": [
+            4.9,
+            2,
+            -60
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            6.2,
+            4,
+            0.6
+          ],
+          "visible": true,
+          "castShadows": true,
+          "mesh": {
+            "primitive": "cube",
+            "args": [
+              1
+            ]
+          },
+          "material": {
+            "name": "Concrete",
+            "baseColor": [
+              0.5,
+              0.5,
+              0.47,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.9,
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1,
+            "normalScale": 1,
+            "occlusionStrength": 1,
+            "alphaCutoff": 0,
+            "doubleSided": false,
+            "unlit": false,
+            "blend": "opaque"
+          },
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "radius": 0.5,
+            "height": 1,
+            "isTrigger": false,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exit Door",
+      "position": [
+        0,
+        1.52,
+        -60
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        3,
+        3,
+        0.3
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cube",
+        "args": [
+          1
+        ]
+      },
+      "material": {
+        "name": "Rusty Iron",
+        "baseColor": [
+          0.42,
+          0.22,
+          0.12,
+          1
+        ],
+        "metallic": 0.6,
+        "roughness": 0.65,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      },
+      "rigidBody": {
+        "type": "dynamic",
+        "shape": "box",
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "halfExtents": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "radius": 0.5,
+        "height": 1,
+        "isTrigger": false,
+        "layer": 0,
+        "collidesWith": 65535,
+        "mass": 20,
+        "friction": 0.2,
+        "restitution": 0.1,
+        "linearDamping": 0.05,
+        "angularDamping": 0.1,
+        "useGravity": true,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "ccd": false
+      },
+      "joint": {
+        "type": "slider",
+        "target": "",
+        "anchor": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "useLimits": true,
+        "limitMin": 0,
+        "limitMax": 3.2,
+        "motorSpeed": 1.5,
+        "motorForce": 0,
+        "distance": 1,
+        "stiffness": 50,
+        "damping": 2,
+        "collideConnected": false
+      }
+    },
+    {
+      "name": "Cog Pedestal",
+      "position": [
+        0,
+        0.5,
+        -14
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cube",
+        "args": [
+          1
+        ]
+      },
+      "material": {
+        "name": "Dark Concrete",
+        "baseColor": [
+          0.28,
+          0.29,
+          0.3,
+          1
+        ],
+        "metallic": 0,
+        "roughness": 0.85,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Cogs",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Cog 1",
+          "position": [
+            -7,
+            1.4,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.6,
+              0.6,
+              0.6
+            ],
+            "radius": 0.5,
+            "height": 2,
+            "isTrigger": true,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "children": [
+            {
+              "name": "Cog Mesh",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0.7071067811865475,
+                0.7071067811865476
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "primitive": "torus",
+                "args": [
+                  0.32,
+                  0.12,
+                  12,
+                  24
+                ]
+              },
+              "material": {
+                "name": "Brass",
+                "baseColor": [
+                  1,
+                  0.72,
+                  0.3,
+                  1
+                ],
+                "metallic": 1,
+                "roughness": 0.3,
+                "emissive": [
+                  1,
+                  0.6,
+                  0.2
+                ],
+                "emissiveStrength": 0.25,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Cog 2",
+          "position": [
+            0,
+            1.6,
+            -14
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.6,
+              0.6,
+              0.6
+            ],
+            "radius": 0.5,
+            "height": 2,
+            "isTrigger": true,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "children": [
+            {
+              "name": "Cog Mesh",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0.7071067811865475,
+                0.7071067811865476
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "primitive": "torus",
+                "args": [
+                  0.32,
+                  0.12,
+                  12,
+                  24
+                ]
+              },
+              "material": {
+                "name": "Brass",
+                "baseColor": [
+                  1,
+                  0.72,
+                  0.3,
+                  1
+                ],
+                "metallic": 1,
+                "roughness": 0.3,
+                "emissive": [
+                  1,
+                  0.6,
+                  0.2
+                ],
+                "emissiveStrength": 0.25,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Cog 3",
+          "position": [
+            0,
+            1.1,
+            -55
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              0.6,
+              0.6,
+              0.6
+            ],
+            "radius": 0.5,
+            "height": 2,
+            "isTrigger": true,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          },
+          "children": [
+            {
+              "name": "Cog Mesh",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0.7071067811865475,
+                0.7071067811865476
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "primitive": "torus",
+                "args": [
+                  0.32,
+                  0.12,
+                  12,
+                  24
+                ]
+              },
+              "material": {
+                "name": "Brass",
+                "baseColor": [
+                  1,
+                  0.72,
+                  0.3,
+                  1
+                ],
+                "metallic": 1,
+                "roughness": 0.3,
+                "emissive": [
+                  1,
+                  0.6,
+                  0.2
+                ],
+                "emissiveStrength": 0.25,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Checkpoints",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Canal Checkpoint",
+          "position": [
+            0,
+            1,
+            -16
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              8,
+              1,
+              0.75
+            ],
+            "radius": 0.5,
+            "height": 2,
+            "isTrigger": true,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Bank Checkpoint",
+          "position": [
+            0,
+            1,
+            -33
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              8,
+              1,
+              0.75
+            ],
+            "radius": 0.5,
+            "height": 2,
+            "isTrigger": true,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Gallery Checkpoint",
+          "position": [
+            0,
+            1,
+            -49
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              8,
+              1,
+              0.75
+            ],
+            "radius": 0.5,
+            "height": 2,
+            "isTrigger": true,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hazards",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Canal Floor",
+          "position": [
+            0,
+            -4.1,
+            -24
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              8,
+              0.3,
+              6
+            ],
+            "radius": 0.5,
+            "height": 2,
+            "isTrigger": true,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        },
+        {
+          "name": "Chasm Floor",
+          "position": [
+            0,
+            -7,
+            -42
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "rigidBody": {
+            "type": "static",
+            "shape": "box",
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "halfExtents": [
+              20,
+              0.5,
+              5
+            ],
+            "radius": 0.5,
+            "height": 2,
+            "isTrigger": true,
+            "layer": 0,
+            "collidesWith": 65535,
+            "mass": 1,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "linearDamping": 0.05,
+            "angularDamping": 0.1,
+            "useGravity": true,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "ccd": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Finish",
+      "position": [
+        0,
+        1,
+        -62
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "rigidBody": {
+        "type": "static",
+        "shape": "box",
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "halfExtents": [
+          1.5,
+          1,
+          1
+        ],
+        "radius": 0.5,
+        "height": 2,
+        "isTrigger": true,
+        "layer": 0,
+        "collidesWith": 65535,
+        "mass": 1,
+        "friction": 0.5,
+        "restitution": 0.1,
+        "linearDamping": 0.05,
+        "angularDamping": 0.1,
+        "useGravity": true,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "ccd": false
+      }
+    },
+    {
+      "name": "Hero",
+      "position": [
+        0,
+        0,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "characterController": {
+        "center": [
+          0,
+          0.9,
+          0
+        ],
+        "radius": 0.35,
+        "height": 1.8,
+        "stepHeight": 0.3,
+        "slopeLimit": 45,
+        "snapToGround": 0.2,
+        "skinWidth": 0.02,
+        "pushBodies": true,
+        "mass": 40,
+        "layer": 1,
+        "collidesWith": 65535
+      },
+      "behaviours": [
+        {
+          "script": "Player",
+          "enabled": true,
+          "overrides": {}
+        }
+      ],
+      "children": [
+        {
+          "name": "Body",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "children": [
+            {
+              "name": "Torso",
+              "position": [
+                0,
+                0.7,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "primitive": "cylinder",
+                "args": [
+                  0.32,
+                  1.1,
+                  16
+                ]
+              },
+              "material": {
+                "name": "Overalls",
+                "baseColor": [
+                  0.15,
+                  0.3,
+                  0.7,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.7,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Head",
+              "position": [
+                0,
+                1.5,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "primitive": "sphere",
+                "args": [
+                  0.24,
+                  16,
+                  10
+                ]
+              },
+              "material": {
+                "name": "Skin",
+                "baseColor": [
+                  0.85,
+                  0.65,
+                  0.5,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Helmet",
+              "position": [
+                0,
+                1.6,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                0.6,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "primitive": "sphere",
+                "args": [
+                  0.27,
+                  16,
+                  8
+                ]
+              },
+              "material": {
+                "name": "Helmet",
+                "baseColor": [
+                  1,
+                  0.75,
+                  0.1,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.4,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Visor",
+              "position": [
+                0,
+                1.5,
+                -0.2
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                0.3,
+                0.1,
+                0.1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "primitive": "cube",
+                "args": [
+                  1
+                ]
+              },
+              "material": {
+                "name": "Iron",
+                "baseColor": [
+                  0.12,
+                  0.12,
+                  0.13,
+                  1
+                ],
+                "metallic": 1,
+                "roughness": 0.45,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Status",
+      "position": [
+        22,
+        -16,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "text2d": {
+        "space": "screen",
+        "anchor": "top-left",
+        "order": 0,
+        "text": "Cogs 0 / 3",
+        "fontSize": 26,
+        "fontFamily": "sans-serif",
+        "bold": true,
+        "color": [
+          1,
+          0.8,
+          0.4,
+          1
+        ],
+        "align": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "maxWidth": 0,
+        "outlineWidth": 2,
+        "outlineColor": [
+          0,
+          0,
+          0,
+          0.7
+        ]
+      }
+    },
+    {
+      "name": "Message",
+      "position": [
+        0,
+        -80,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "text2d": {
+        "space": "screen",
+        "anchor": "top",
+        "order": 0,
+        "text": "",
+        "fontSize": 26,
+        "fontFamily": "sans-serif",
+        "bold": true,
+        "color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "align": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.2,
+        "maxWidth": 0,
+        "outlineWidth": 4,
+        "outlineColor": [
+          0.05,
+          0.1,
+          0.15,
+          0.9
+        ]
+      }
+    },
+    {
+      "name": "Controls",
+      "position": [
+        0,
+        12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "text2d": {
+        "space": "screen",
+        "anchor": "bottom",
+        "order": 0,
+        "text": "WASD / arrows: walk   Space: jump   R: restart",
+        "fontSize": 14,
+        "fontFamily": "sans-serif",
+        "bold": false,
+        "color": [
+          1,
+          1,
+          1,
+          0.85
+        ],
+        "align": "center",
+        "verticalAlign": "bottom",
+        "lineHeight": 1.2,
+        "maxWidth": 0,
+        "outlineWidth": 2,
+        "outlineColor": [
+          0,
+          0,
+          0,
+          0.7
+        ]
+      }
+    },
+    {
+      "name": "Sounds",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Cog",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 1,
+            "pitch": 1,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                0,
+                988,
+                0,
+                0,
+                0.05,
+                0.28,
+                0.5,
+                0,
+                0,
+                0.5,
+                0,
+                1.335,
+                0.07,
+                0,
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Jump",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 1,
+            "pitch": 1,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                0,
+                280,
+                2.4,
+                0,
+                0.07,
+                0.16,
+                0,
+                0,
+                0,
+                0.35,
+                0,
+                1,
+                0,
+                0,
+                5000,
+                0.3,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Splash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 1,
+            "pitch": 1,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                4,
+                2400,
+                -3.5,
+                0,
+                0.02,
+                0.14,
+                0.4,
+                0,
+                0,
+                0.5,
+                0,
+                1,
+                0,
+                0,
+                5000,
+                0.6,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Knock",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 1,
+            "pitch": 1,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                2,
+                160,
+                -2.5,
+                0,
+                0.04,
+                0.3,
+                0.8,
+                0,
+                0,
+                0.5,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0.9,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Pump",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 1,
+            "pitch": 1,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                0,
+                330,
+                1.6,
+                0,
+                0.18,
+                0.3,
+                0,
+                0.05,
+                14,
+                0.4,
+                0,
+                1,
+                0,
+                0.11,
+                0,
+                0.28,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Win",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 1,
+            "pitch": 1,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                2,
+                660,
+                0,
+                0,
+                0.05,
+                0.14,
+                0,
+                0,
+                0,
+                0.5,
+                0,
+                1.5,
+                0.05,
+                0,
+                0,
+                0.45,
+                1
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Camera",
+      "position": [
+        0,
+        7,
+        14
+      ],
+      "rotation": [
+        -0.24708745505109206,
+        0,
+        0,
+        0.9689931834416455
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "camera": {
+        "projection": "perspective",
+        "fovDeg": 55,
+        "orthoSize": 5,
+        "near": 0.1,
+        "far": 300,
+        "priority": 0
+      },
+      "behaviours": [
+        {
+          "script": "Follow",
+          "enabled": true,
+          "overrides": {}
+        }
+      ]
+    },
+    {
+      "name": "Sun",
+      "position": [
+        10,
+        20,
+        10
+      ],
+      "rotation": [
+        -0.4529217684659922,
+        0.29038576565149815,
+        0.15887636991632428,
+        0.8278262365006575
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "light": {
+        "type": "directional",
+        "color": [
+          1,
+          0.95,
+          0.85
+        ],
+        "intensity": 3,
+        "range": 12,
+        "innerAngle": 20,
+        "outerAngle": 30,
+        "castShadows": true
+      }
+    }
+  ]
+}
